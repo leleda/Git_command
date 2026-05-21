@@ -10,13 +10,23 @@ git config --global https.proxy https://127.0.0.1:7890
 
 git remote add origin git@github.com:leleda/test.git
 
-https://github.com/leleda/test.git
 
+#重新指定远程仓库位置
+git remote set-url github https://github.com/leleda/Git_python.git
+
+#推送到远程仓库
+git push -u github main
+
+# 删除远程别名
+git remote remove github_test
+
+#删除远程分支
+git push github --delete master
+
+
+#添加以及提交
 git add lele.txt
 
 git commit -m  "test code"
 
-git push -u origin master
-
-git clone https://github.com/leleda/work_experience.git
 
